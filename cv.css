@@ -1,0 +1,28 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #111;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.portrait {
+  width: 2000px;
+  height: 2000px;
+  background-image: url("download (1)");
+  background-size: cover;
+  background-position: center;
+  
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.portrait p {
+  font-size: 14px;
+  line-height: 16px;
+  font-weight: bold;
+  text-align: justify;
+}
